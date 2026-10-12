@@ -7,11 +7,11 @@ You might normally play racing games but discover that you enjoy strategy, adven
 Create a Personal Game List
 Instead of downloading everything that looks interesting, create a shortlist of games you actually want to try. This can make it easier to decide what to play when you have limited free time.
 Consider adding:
-●	New releases that interest you
-●	Highly rated games you have never played
-●	Games recommended by friends
-●	Shorter titles suitable for weekend sessions
-●	Multiplayer games for group gaming
+● New releases that interest you
+● Highly rated games you have never played
+● Games recommended by friends
+● Shorter titles suitable for weekend sessions
+● Multiplayer games for group gaming
 ## 2. Take Advantage of Game Variety
 A major advantage of a subscription is having access to different types of gaming experiences. You do not need to finish one game before trying another.
 For example, you could play a story-driven adventure during the week and switch to a racing or sports game when you want something more casual. This variety can help prevent gaming fatigue.
